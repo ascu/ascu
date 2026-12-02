@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/ascu">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=4DD0E1&center=true&vCenter=true&width=520&lines=Building+apps+for+Android+%26+iOS;Kotlin+Multiplatform+%2B+Compose;BLE%2C+sensors+%26+location+on+mobile;Shipping+from+Malm%C3%B6%2C+Sweden+%F0%9F%87%B8%F0%9F%87%AA" alt="typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=4DD0E1&center=true&vCenter=true&width=520&lines=Building+apps+for+Android+%26+iOS;Kotlin+Multiplatform+%2B+Compose;BLE%2C+sensors+%26+location+on+mobile;Shipping+from+Stockholm%2C+Sweden+%F0%9F%87%B8%F0%9F%87%AA" alt="typing intro" />
   </a>
 </p>
 
@@ -15,7 +15,7 @@
 
 ```kotlin
 object Alvin {
-    val basedIn  = "Malmö, Sweden"
+    val basedIn  = "Stockholm, Sweden"
     val focus    = listOf("Android", "iOS", "Kotlin Multiplatform")
     val enjoys   = listOf("Bluetooth LE", "sensors & location", "clean architecture")
     val backends = listOf("Grails", "Supabase", "Firebase")
